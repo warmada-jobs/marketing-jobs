@@ -1,16 +1,16 @@
 # US Marketing Jobs
 
-Open marketing roles at US employers: 199 marketing roles at 130 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=marketing).** Last updated 2026-12-05.
+Open marketing roles at US employers: 199 marketing roles at 131 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=marketing).** Last updated 2026-12-06.
 
 All 199 are listed below. Browse the newest on [warmada.com/jobs/marketing](https://warmada.com/jobs/marketing?utm_source=github&utm_medium=list&utm_campaign=marketing).
 
-**By city:** New York (41) · San Francisco (40) · Seattle (3) · Boston (5) · Austin (3) · Chicago (2) · Los Angeles (6) · Denver (3) · Washington, DC (2) · Miami (1) · Remote (51) · Elsewhere in the US (42)
+**By city:** New York (42) · San Francisco (39) · Seattle (3) · Boston (5) · Austin (3) · Chicago (2) · Los Angeles (6) · Denver (3) · Washington, DC (2) · Miami (1) · Remote (51) · Elsewhere in the US (42)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a marketing role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (41)
+## New York (42)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Brex](https://warmada.com/companies/brex?utm_source=github&utm_medium=list&utm_campaign=marketing) | Talent Brand Manager | New York, New York, United States | Dec 3 | [Apply](https://www.brex.com/careers/8970830002?gh_jid=8970830002) · [Find the hiring manager](https://warmada.com/job/brex-talent-brand-manager-e17203b5-448c-4147-ae34-15bb923dfd59?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 | [Datadog](https://warmada.com/companies/datadog?utm_source=github&utm_medium=list&utm_campaign=marketing) | Talent Engagement Marketing Manager | New York, New York, USA | Dec 3 | [Apply](https://careers.datadoghq.com/detail/8434672/?gh_jid=8434672) · [Find the hiring manager](https://warmada.com/job/datadog-talent-engagement-marketing-manager-fcbdeb2a-6ab9-41c2-bf2e-ccda33adefdf?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 | [Robinhood](https://warmada.com/companies/robinhood?utm_source=github&utm_medium=list&utm_campaign=marketing) | Director of Creative, Performance Marketing | Menlo Park, CA; New York, NY | Dec 3 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8435003?t=gh_src=&gh_jid=8435003) · [Find the hiring manager](https://warmada.com/job/robinhood-director-of-creative-performance-marketing-68c524d3-5192-4915-95da-71d7dbcd83f1?utm_source=github&utm_medium=list&utm_campaign=marketing) |
+| [Podium Automation](https://warmada.com/companies/podium-automation?utm_source=github&utm_medium=list&utm_campaign=marketing) | Sales &amp; Marketing Intern (Summer 2027) | New York City | Dec 3 | [Apply](https://jobs.ashbyhq.com/podium-automation/4a3dcaeb-a406-4942-922c-692c4fa346a0) · [Find the hiring manager](https://warmada.com/job/podium-automation-sales-and-marketing-intern-summer-2027-96b408cd-0f3d-449c-bbf6-bf6b0ae30934?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 | Mammoth Brands | Senior Manager, Influencer Marketing | New York, NY | Dec 2 | [Apply](https://job-boards.greenhouse.io/mammothbrands/jobs/8439112) · [Find the hiring manager](https://warmada.com/job/mammoth-brands-senior-manager-influencer-marketing-3f64b083-3cd3-41d7-a6f7-960cee94aac8?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 | [Orchestra](https://warmada.com/companies/orchestra?utm_source=github&utm_medium=list&utm_campaign=marketing) | Communications Fellowship - Technology (Spring 2027) | New York, N.Y. or Waltham, MA | Dec 2 | [Apply](https://job-boards.greenhouse.io/orchestra/jobs/8969797002) · [Find the hiring manager](https://warmada.com/job/orchestra-communications-fellowship-technology-spring-2027-8a13696f-488a-4f61-b44b-b7afe7190754?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 | [Peloton](https://warmada.com/companies/peloton?utm_source=github&utm_medium=list&utm_campaign=marketing) | Marketing Data Scientist | New York, New York | Dec 2 | [Apply](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414015) · [Find the hiring manager](https://warmada.com/job/peloton-marketing-data-scientist-130130a8-bce0-46fe-9729-9918c902fe9e?utm_source=github&utm_medium=list&utm_campaign=marketing) |
@@ -56,7 +57,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Peloton](https://warmada.com/companies/peloton?utm_source=github&utm_medium=list&utm_campaign=marketing) | Sr. Director, Social Media | New York, New York | Nov 23 | [Apply](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399963) · [Find the hiring manager](https://warmada.com/job/peloton-sr-director-social-media-05a2695b-a5c9-4c2a-847f-8cf4255dbe5e?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 | [Nivoda](https://warmada.com/companies/nivoda?utm_source=github&utm_medium=list&utm_campaign=marketing) | Senior Product Marketing Manager | NYC | Nov 23 | [Apply](https://jobs.ashbyhq.com/Nivoda/07e19352-024c-40bc-876a-974e8747c1aa) · [Find the hiring manager](https://warmada.com/job/nivoda-senior-product-marketing-manager-b657e689-b97e-4275-b4f1-c6e60bf7855e?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 
-## San Francisco (40)
+## San Francisco (39)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -99,15 +100,14 @@ A bad listing? Email hello@warmada.com with the link.
 | [Waymo](https://warmada.com/companies/waymo?utm_source=github&utm_medium=list&utm_campaign=marketing) | Safety Communications Manager | Mountain View, CA, USA; San Francisco, CA, USA; | Nov 23 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8397708) · [Find the hiring manager](https://warmada.com/job/waymo-safety-communications-manager-33f96cc0-1f90-4470-b3dd-d5156f297e18?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 | [Figma](https://warmada.com/companies/figma?utm_source=github&utm_medium=list&utm_campaign=marketing) | Data Scientist, Marketing | San Francisco, CA • New York, NY • United States | Nov 23 | [Apply](https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004) · [Find the hiring manager](https://warmada.com/job/figma-data-scientist-marketing-c3f01a5a-5f8c-42d4-afad-37917f4e2e52?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 | [Exa](https://warmada.com/companies/exa?utm_source=github&utm_medium=list&utm_campaign=marketing) | Executive Communications Lead | San Francisco, California | Nov 22 | [Apply](https://jobs.ashbyhq.com/exa/4f76ad03-138b-48d3-a5f4-a3aae104da79) · [Find the hiring manager](https://warmada.com/job/exa-executive-communications-lead-99348c8f-cf37-4ad5-978b-d96c5f05ef9b?utm_source=github&utm_medium=list&utm_campaign=marketing) |
-| [Exa](https://warmada.com/companies/exa?utm_source=github&utm_medium=list&utm_campaign=marketing) | Social Media Strategist | San Francisco, California | Nov 21 | [Apply](https://jobs.ashbyhq.com/exa/fdecb657-e185-4fb4-b04c-d2c1fec240ff) · [Find the hiring manager](https://warmada.com/job/exa-social-media-strategist-6b30ea2d-6929-41dc-85bb-de75f8c831c6?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 
 ## Seattle (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Possible Finance](https://warmada.com/companies/possible-finance?utm_source=github&utm_medium=list&utm_campaign=marketing) | Product Marketing Lead | Seattle, WA | Dec 5 | [Apply](https://jobs.ashbyhq.com/possible-finance/da5341ec-6c12-4bc6-8bdb-1a055f7670ab) · [Find the hiring manager](https://warmada.com/job/possible-finance-product-marketing-lead-725f212e-f243-48ec-9b64-5f7e1ceff2d6?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 | [Orchard](https://warmada.com/companies/orchard?utm_source=github&utm_medium=list&utm_campaign=marketing) | Growth Marketing Lead, Organic &amp; Discovery | Seattle, Washington, United States | Dec 3 | [Apply](https://job-boards.greenhouse.io/orchard/jobs/8971535002) · [Find the hiring manager](https://warmada.com/job/orchard-growth-marketing-lead-organic-and-discovery-466e2c2a-4e61-4b3b-9e36-39a6696e7ca4?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 | [Possible Finance](https://warmada.com/companies/possible-finance?utm_source=github&utm_medium=list&utm_campaign=marketing) | Marketing Technology Lead | Seattle, WA | Dec 1 | [Apply](https://jobs.ashbyhq.com/possible-finance/f3e98384-95ad-4e26-895b-c6b1781d49df) · [Find the hiring manager](https://warmada.com/job/possible-finance-marketing-technology-lead-e9faa53e-f77b-41ee-a444-2c206c5cd868?utm_source=github&utm_medium=list&utm_campaign=marketing) |
-| [Possible Finance](https://warmada.com/companies/possible-finance?utm_source=github&utm_medium=list&utm_campaign=marketing) | Product Marketing Lead | Seattle, WA | Dec 1 | [Apply](https://jobs.ashbyhq.com/possible-finance/20ecf5a0-d110-4de5-9ffd-7497e33b7d1b) · [Find the hiring manager](https://warmada.com/job/possible-finance-product-marketing-lead-5353dbd3-0760-4fd3-8e9c-03ea191fba12?utm_source=github&utm_medium=list&utm_campaign=marketing) |
 
 ## Boston (5)
 
